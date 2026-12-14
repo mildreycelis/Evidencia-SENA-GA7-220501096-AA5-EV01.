@@ -2,10 +2,6 @@ EVIDENCIA GA7-220501096-AA5-EV01
 Aprendiz: Mildrey Celis
 
 Enlace del repositorio GitHub:
-PENDIENTE: pega aquí la URL real del repositorio después de crearlo y subir el proyecto.
+https://github.com/mildreycelis/Evidencia-SENA-GA7-220501096-AA5-EV01
 
-Pasos:
-1. Crea un repositorio vacío en https://github.com/new
-2. Copia la URL HTTPS del repositorio.
-3. Ejecuta los comandos de versionamiento que aparecen en README.md.
-4. Reemplaza este texto por la URL real y guarda el archivo.
+
